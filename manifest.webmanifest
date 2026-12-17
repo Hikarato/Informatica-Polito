@@ -1,0 +1,29 @@
+{
+  "name": "Eserciziario di Informatica",
+  "short_name": "Informatica",
+  "description": "Teoria, tracce d'esame risolte, laboratorio Python e simulazioni per l'esame di Informatica (Politecnico di Torino)",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#040a14",
+  "theme_color": "#060c1a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
